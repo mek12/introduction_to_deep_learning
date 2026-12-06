@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.6138392857142857,
+  "macro_F1": 0.1599145299145299,
+  "balanced_accuracy": 0.20255072463768115,
+  "best_epoch": 1,
+  "parameters": 788741
+}

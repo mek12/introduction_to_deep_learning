@@ -1,0 +1,9 @@
+{
+  "python": "3.10.7",
+  "device": "cpu",
+  "torch": "1.13.1",
+  "numpy": "1.26.4",
+  "pandas": "2.3.3",
+  "PIL": "9.2.0",
+  "matplotlib": "3.9.0"
+}
