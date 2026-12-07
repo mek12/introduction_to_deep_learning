@@ -1,0 +1,10 @@
+{
+  "MAE": 77.19036865234375,
+  "RMSE": 121.59808349609375,
+  "R2": 0.954433660954237,
+  "best_epoch": 77,
+  "best_validation_loss": 0.06918318381411119,
+  "epochs_trained": 92,
+  "stopped_early": true,
+  "parameters": 39937
+}
